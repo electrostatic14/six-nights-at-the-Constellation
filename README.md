@@ -27,3 +27,5 @@
 - Движок: *Godot*
 - Язык: *Java*
 - Инструменты: *ChatGPT Astra 6.3, Sol 6.2, Fish Audio, SketchHub*
+<img width="1560" height="720" alt="XRecorder_25122026_000820" src="https://github.com/user-attachments/assets/c3cbcc07-3962-46b1-8071-1cf7f4eb8669" />
+<img width="1560" height="720" alt="Screenshot_2026-12-24-21-21-14-518_org neonplaza nightshift" src="https://github.com/user-attachments/assets/54a404e9-ee47-479f-a050-57ebc3ebee6a" />
