@@ -1,4 +1,4 @@
-# Five Nights at the Constellation
+# Six Nights at the Constellation
 
 Фанатская мобильная хоррор-игра в духе FNAF. Некоммерческий учебный проект.
 
